@@ -28,6 +28,18 @@ Sou entusiasta de **desempenho, baixa latência (input lag / DPC) e engenharia d
 
 ---
 
+### 📸 Prévia dos Projetos (Capturas Reais)
+
+| [🎛️ Painel `gg v3.4.1` — Visão Geral](https://github.com/SrJeffreyI/gg) | [🎛️ Painel `gg v3.4.1` — Central ggOS](https://github.com/SrJeffreyI/gg) |
+| :---: | :---: |
+| [![Painel gg Visão Geral](https://raw.githubusercontent.com/SrJeffreyI/gg/main/screenshots/01_visao_geral.png)](https://github.com/SrJeffreyI/gg) | [![Painel gg Central ggOS](https://raw.githubusercontent.com/SrJeffreyI/gg/main/screenshots/02_central_ggos.png)](https://github.com/SrJeffreyI/gg) |
+
+| [🪟 ggOS 22H2 PT-BR — Menu Iniciar Limpo](https://github.com/SrJeffreyI/ggOS-22H2-ptBR) | [🪟 ggOS 22H2 PT-BR — Idle (`62` proc. · `0,9 GB` RAM)](https://github.com/SrJeffreyI/ggOS-22H2-ptBR) |
+| :---: | :---: |
+| [![ggOS Menu Iniciar](https://raw.githubusercontent.com/SrJeffreyI/ggOS-22H2-ptBR/main/screenshots/03_menu_iniciar.png)](https://github.com/SrJeffreyI/ggOS-22H2-ptBR) | [![ggOS Gerenciador de Tarefas](https://raw.githubusercontent.com/SrJeffreyI/ggOS-22H2-ptBR/main/screenshots/05_gerenciador_tarefas.png)](https://github.com/SrJeffreyI/ggOS-22H2-ptBR) |
+
+---
+
 ### 🛠️ Tecnologias & Foco Técnico
 
 - **Linguagens & UI:** C# (.NET Framework 4.x) · PowerShell · Batch / CMD · HTML / CSS / JavaScript
